@@ -32,4 +32,3 @@ The focus was on creating realistic, non-salesy content that feels like a real u
 - Understanding of UGC-style storytelling  
 - Writing hooks, CTAs, and captions for short-form content  
 - Generating platform-appropriate marketing copy
-# FUTURE_PE_02
